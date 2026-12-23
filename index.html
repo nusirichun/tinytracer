@@ -10,7 +10,7 @@
 <link rel="preload" href="fonts/Baloo2-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tinytracer.app/">
 <meta property="og:title" content="TinyTracer: Kids Handwriting App">
@@ -43,7 +43,7 @@
     <p class="note">Letter and shape tracing are free. Premium unlocks the rest. <a href="#free">See what's free</a>.</p>
   </div>
   <div class="visual">
-    <img class="ipad" src="img/ipad-trace.jpg" width="600" height="450" fetchpriority="high" alt="TinyTracer on iPad: tracing the letter p with numbered strokes">
+    <picture><source media="(max-width:599px)" srcset="img/trace-close.jpg" width="880" height="824"><img class="ipad" src="img/ipad-trace.jpg" width="600" height="450" fetchpriority="high" alt="TinyTracer on iPad: tracing a letter with numbered strokes"></picture>
     <img class="buddy" src="img/pip-wave.png" width="243" height="323" alt="Pip, a TinyTracer buddy, waving">
     <img class="phone" src="img/trace.jpg" width="140" height="304" alt="TinyTracer on iPhone: tracing the letter B">
   </div>
@@ -54,9 +54,9 @@
   <div class="grid three steps">
     <div class="card"><h3>Trace it</h3><p>Letter tracing and number tracing with numbered strokes and arrows that show the stroke order. Use a finger or Apple Pencil, and hear the letter name, its sound and a real word.</p></div>
     <div class="card"><h3>Write it!</h3><p>Handwriting practice without the guide. Your child writes a letter or number from memory, earns up to 3 stars, and compares their try with the model.</p></div>
-    <div class="card" id="sheets"><h3>Print tracing sheets</h3><p>Eight free PDFs to print, no sign-up: an A–Z chart, capitals, lowercase, numbers 0–10 and 11–20, pre-writing strokes, shapes, and b and d practice, all with numbered start dots and arrows. <a href="printables/">Get the free printable sheets</a>. In the app, Tracer and Author profiles can also print a sheet with your child's name. It is made on your phone or iPad, and nothing is sent to us.</p></div>
+    <div class="card" id="sheets"><h3>Print tracing sheets</h3><p>Eight free PDFs, no sign-up: letters, numbers, shapes and pre-writing strokes, with numbered start dots. <a href="printables/">Get the free printable sheets</a>.</p></div>
   </div>
-  <div class="card" id="map"><h3>Practice map</h3><p>A one-page printout from the Skill Map. Empty, half and full dots show how much your child has practiced in the app, with a strip to trace their name. It is made on your device and counts practice, not ability. <a href="printables/#map">See a sample</a>.</p></div>
+  <div class="card" id="map"><h3>Practice map</h3><p>A one-page printout of what your child has practiced in the app. It counts practice, not ability. <a href="printables/#map">See a sample</a>.</p></div>
   <div class="card bag" id="bag">
     <div><h3>My School Bag, for getting ready for school</h3><p>Practice in the app packs things into your child's bag: a pencil for letters, a ruler for numbers, a book for words. Tracer profiles have 6 pockets and Author profiles have 8. It counts practice, not ability.</p></div>
     <img src="img/school-bag.jpg" width="900" height="891" loading="lazy" alt="My School Bag in TinyTracer: three pockets packed and three still to fill">
@@ -102,6 +102,7 @@
     <div class="card"><h3>Parent Gate</h3><p>Purchases, settings and the Parent area sit behind a short check where a grown-up types a number written out in words.</p></div>
     <div class="card"><h3>Parent Dashboard</h3><p>See what your child practiced, for how long, their streaks, and a weekly card you can send to family.</p></div>
   </div>
+  <p class="mid-cta"><a class="badge" href="https://apps.apple.com/app/apple-store/id6794721203?pt=129158292&amp;ct=website&amp;mt=8"><img src="img/app-store-badge.svg" width="144" height="48" alt="Download on the App Store"></a></p>
 </section>
 
 <section aria-labelledby="stages">
